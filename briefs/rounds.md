@@ -34,6 +34,16 @@ Write the whole report in simple German.
    Tap through all pages. With one member, 0 shared evenings is correct.
 6. Then follow your persona's goal.
 
+## New in this version (package 57): test this most
+- The sheet behind the plus button is new. Type a drink into the search field on top, once
+  with a typo (for example "jegermeister" or "caipirina"), pick a hit, change the amount, take the
+  photo, save. Is everything you need visible without scrolling?
+- Log a second drink through a tile under "Arten", and look at "Eigenes eintragen" with a drink
+  that does not exist.
+- Expected points: Vodka 4 cl = 3,5, Jägermeister 4 cl = 3,1. Compare the preview in the sheet with
+  the points shown after saving and in the ranking. A difference is a major issue.
+- The sign-in page was made smaller: is the form visible, is the chosen tab clear?
+
 ## Not a bug here
 - No live camera, the sample picture, no push messages, no installation to the home screen.
 - The song search or map tiles failing to load: mention it once, as minor.
