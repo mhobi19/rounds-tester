@@ -182,10 +182,10 @@
   {
     "id": "tom",
     "platform": "web",
-    "profile": "Plumber, 46, checks websites on an old small iPhone between jobs, has little time.",
-    "goal": "Find out what the site offers and how to get in touch, in under two minutes.",
-    "locale": "en-GB",
-    "geo": [51.5072, -0.1276],
+    "profile": "Tom, 28, plumber, uses an old small iPhone in a bar, reads German, has little time and skips explanations.",
+    "goal": "Log drinks as fast as possible: add a second drink, then find out how to correct or delete a wrong one.",
+    "locale": "de-DE",
+    "geo": [50.9375, 6.9603],
     "device": {"name": "iPhone SE, Safari (WebKit)", "emulate": "iPhone SE", "theme": "light"}
   },
   {
@@ -200,8 +200,8 @@
   {
     "id": "lena",
     "platform": "web",
-    "profile": "Architect, 52, reads German, gets dizzy from moving pages, reduced motion on.",
-    "goal": "Read the main pages fully, legal pages included, and check that nothing moves on its own.",
+    "profile": "Lena, 34, architect, reads everything in German carefully, gets dizzy from moving pages, reduced motion on.",
+    "goal": "Read the main tabs, statistics, profile, privacy and imprint pages, and check that nothing moves on its own.",
     "locale": "de-DE",
     "geo": [52.52, 13.405],
     "device": {"name": "iPhone 15 Pro Max, Safari (WebKit)", "emulate": "iPhone 15 Pro Max", "theme": "light", "reduce_motion": true}
