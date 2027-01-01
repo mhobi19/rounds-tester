@@ -34,15 +34,20 @@ Write the whole report in simple German.
    Tap through all pages. With one member, 0 shared evenings is correct.
 6. Then follow your persona's goal.
 
-## New in this version (package 57): test this most
-- The sheet behind the plus button is new. Type a drink into the search field on top, once
-  with a typo (for example "jegermeister" or "caipirina"), pick a hit, change the amount, take the
-  photo, save. Is everything you need visible without scrolling?
-- Log a second drink through a tile under "Arten", and look at "Eigenes eintragen" with a drink
-  that does not exist.
-- Expected points: Vodka 4 cl = 3,5, Jägermeister 4 cl = 3,1. Compare the preview in the sheet with
-  the points shown after saving and in the ranking. A difference is a major issue.
-- The sign-in page was made smaller: is the form visible, is the chosen tab clear?
+## New in this version (package 58): test this most
+Rounds now keeps the last loaded state on the device for times without a network. You cannot switch
+the network off here, so check that normal use with a network is still right:
+- After logging a drink, switch Rangliste between Heute, Woche, Monat and Gesamt several times. The
+  numbers must fit each period and include your new drink. Old numbers are a major issue.
+- Reload the page (gesture.sh reload) in Rangliste and in Verlauf. You stay signed in and everything
+  comes back, photos included.
+- Create a second group, switch between both groups. Never may members, points or drinks of one group
+  show in the other one.
+- Tap the refresh symbol at the top right.
+- No box with "Offline", "Kein Netz" or "Stand:" may stay on screen while the network works.
+- In "Dein Abend", open "Heimweg-Check": its grams must match the card.
+- At the very end sign out (Gruppe, Mein Profil & Gerät) and sign in again with the same account:
+  groups and drinks are back. Keep the password in mind for this, but not in the report.
 
 ## Not a bug here
 - No live camera, the sample picture, no push messages, no installation to the home screen.
