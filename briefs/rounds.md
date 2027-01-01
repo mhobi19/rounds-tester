@@ -35,19 +35,17 @@ Write the whole report in simple German.
    it, tap through all pages and write down which month it shows.
 6. Then follow your persona's goal.
 
-## New in this version (package 62): test this most
-Messages are now correct and clearer.
-- Before your real sign-up is done, note the address you use. After step 4, log out, go to
-  Registrieren and try to sign up again with the SAME address. The message that the address is
-  already registered must appear, with a visible mark on the field. Then change one letter of the
-  address: message and mark must disappear, and name and password must stay. Do not submit again.
-  Then log in with your account.
-- Log in once with a wrong password: clear message, password field marked. Then log in correctly.
-- Singular and plural: with exactly 1 the word must be "Punkt", "Getränk", "Abend", else "Punkte",
-  "Getränke", "Abende". Look in the message after saving, Rangliste, Statistik, Verlauf and the map.
-  Small beer or a low alcohol value with your own amount helps to get exactly 1 point.
-- Use the refresh button in Rangliste several times. No message about "Kein Netz" or
-  "Server gerade nicht erreichbar" may stay while the app works normally.
+## New in this version (package 63): test this most
+The app now reports its own errors in the background. Users must not notice anything.
+- No new message, delay or flicker while you register, log in, save a drink, chat or switch tabs.
+  No "Kein Netz", "Server gerade nicht erreichbar" or "Die Datenbank ist noch nicht aktualisiert"
+  while the app works normally.
+- Log in once with a wrong password, then correctly: clear message, then everything works.
+- You are a normal user: there must be NO tab "Admin" and no list of errors anywhere.
+- Open Datenschutz and read the section "Fehlermeldungen": clear, nothing cut off. Go back: the app
+  still works.
+- Use every tab and the refresh button several times, close and reopen the page once. You stay
+  logged in and your drinks are still there.
 
 ## Not a bug here
 - No live camera, the sample picture, no push messages, no installation to the home screen.
