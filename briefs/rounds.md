@@ -34,14 +34,14 @@ Write the whole report in simple German.
    Tap through all pages. With one member, 0 shared evenings is correct.
 6. Then follow your persona's goal.
 
-## New in this version (package 60): test this most
-Only the look changed: glass cards, depth and shadows. Functions, order and texts are the same as before.
-- On every page: can you read all text, also on the group picture? Is anything cut off, overlapping or unstyled?
-- Is it clear at first glance what to tap? Say where your eye goes first on Rangliste, Verlauf, Karte and Gruppe.
-- Open and close every window: log a drink, counter, person, shop, chat, wheel. Does the content behind it disturb?
-- Selected and pressed buttons: can you tell them apart from the others?
-- Scroll Rangliste and Verlauf up and down and say if it stutters.
-- The news window once says "Neues Aussehen". That is intended.
+## New in this version (package 61): test this most
+You can now change a drink you logged by mistake, on the same evening, instead of deleting it.
+- Log a drink. In Verlauf, tap the pencil on your own entry. Is it clear what it does, next to the bin?
+- Change only the amount and save. Then change the kind of drink with the search and save. Then type your own amount and alcohol.
+- After each save: are name, amount and points right in Verlauf and Rangliste? Do photo, time and place stay? Does the entry say "geändert"?
+- Open the window, change nothing: the save button must stay off. Change something and close without saving: nothing may change.
+- Tap the bin and read the question: it must name the drink. Cancel once, then delete once.
+- Log a normal drink with the plus afterwards. It must work as before, with photo.
 
 ## Not a bug here
 - No live camera, the sample picture, no push messages, no installation to the home screen.
