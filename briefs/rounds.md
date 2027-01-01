@@ -34,17 +34,15 @@ Write the whole report in simple German.
    Tap through all pages. With one member, 0 shared evenings is correct.
 6. Then follow your persona's goal.
 
-## New in this version (package 58b): test this most
-Two things changed:
-- Rangliste: scroll down until the switch Heute / Woche / Monat / Gesamt is in the middle of the
-  screen. Tap all four, several times, also quickly one after the other. The switch must stay where
-  it is. Jumping to the top of the page is a major issue. A page too short to scroll is not a bug.
-  Do the same under "Statistik". The numbers must fit each period and include your drink.
-- The round "Nach oben" button no longer floats over the content. After scrolling down about 600
-  pixels it shows as an arrow in the top bar, left of chat and refresh. Tap it: the page goes to the
-  top and the arrow disappears. Nothing may be covered by it, and chat and refresh must still work.
-- Changing the tab, the group or opening "Statistik" still starts at the top.
-- Give the group a long name (about 30 characters) and check that the top bar stays on one line.
+## New in this version (package 59): test this most
+The code was cleaned up. Nothing should look or behave differently, so look for anything broken:
+- Missing styles: text without spacing, unstyled buttons, overlapping or cut-off parts on any page.
+- Log a drink with the sample picture, also with a selfie, and check it in Rangliste and Verlauf.
+- Group: members, avatars with initials, wheel, settings, and saving a group picture (both crop steps).
+- Chat: send a message, check the avatars and the drink entries.
+- "Mein Abend" card and the monthly review preview in the group settings: tap right and left to
+  change the page, hold to pause, and check that the share card at the end appears.
+- The news window once says "Aufgeräumt". That is intended.
 
 ## Not a bug here
 - No live camera, the sample picture, no push messages, no installation to the home screen.
