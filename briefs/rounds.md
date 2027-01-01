@@ -34,20 +34,17 @@ Write the whole report in simple German.
    Tap through all pages. With one member, 0 shared evenings is correct.
 6. Then follow your persona's goal.
 
-## New in this version (package 58): test this most
-Rounds now keeps the last loaded state on the device for times without a network. You cannot switch
-the network off here, so check that normal use with a network is still right:
-- After logging a drink, switch Rangliste between Heute, Woche, Monat and Gesamt several times. The
-  numbers must fit each period and include your new drink. Old numbers are a major issue.
-- Reload the page (gesture.sh reload) in Rangliste and in Verlauf. You stay signed in and everything
-  comes back, photos included.
-- Create a second group, switch between both groups. Never may members, points or drinks of one group
-  show in the other one.
-- Tap the refresh symbol at the top right.
-- No box with "Offline", "Kein Netz" or "Stand:" may stay on screen while the network works.
-- In "Dein Abend", open "Heimweg-Check": its grams must match the card.
-- At the very end sign out (Gruppe, Mein Profil & Gerät) and sign in again with the same account:
-  groups and drinks are back. Keep the password in mind for this, but not in the report.
+## New in this version (package 58b): test this most
+Two things changed:
+- Rangliste: scroll down until the switch Heute / Woche / Monat / Gesamt is in the middle of the
+  screen. Tap all four, several times, also quickly one after the other. The switch must stay where
+  it is. Jumping to the top of the page is a major issue. A page too short to scroll is not a bug.
+  Do the same under "Statistik". The numbers must fit each period and include your drink.
+- The round "Nach oben" button no longer floats over the content. After scrolling down about 600
+  pixels it shows as an arrow in the top bar, left of chat and refresh. Tap it: the page goes to the
+  top and the arrow disappears. Nothing may be covered by it, and chat and refresh must still work.
+- Changing the tab, the group or opening "Statistik" still starts at the top.
+- Give the group a long name (about 30 characters) and check that the top bar stays on one line.
 
 ## Not a bug here
 - No live camera, the sample picture, no push messages, no installation to the home screen.
