@@ -29,19 +29,25 @@ Write the whole report in simple German.
 3. Log one drink with the plus button. A photo is required. If the live camera is not available,
    tap "Systemkamera nutzen": this test copy then supplies a sample picture by itself.
 4. Check that the drink shows in the ranking (Rangliste) and in the history (Verlauf).
-5. In Rangliste, open the monthly recaps if their cards are there: "Dein ... ist da" (personal)
-   and "Euer ... ist da" (group). They only exist from the last day of a month to the 7th.
-   Tap through all pages. With one member, 0 shared evenings is correct.
+5. Look for the monthly recap cards in Rangliste: "Dein ... ist da" (personal) and "Euer ... ist da"
+   (group). They exist from the last day of a month to the 7th, and only if that month has entries.
+   In a new group on the 1st to 7th there must be NO card for last month. If a card is there, open
+   it, tap through all pages and write down which month it shows.
 6. Then follow your persona's goal.
 
-## New in this version (package 61): test this most
-You can now change a drink you logged by mistake, on the same evening, instead of deleting it.
-- Log a drink. In Verlauf, tap the pencil on your own entry. Is it clear what it does, next to the bin?
-- Change only the amount and save. Then change the kind of drink with the search and save. Then type your own amount and alcohol.
-- After each save: are name, amount and points right in Verlauf and Rangliste? Do photo, time and place stay? Does the entry say "geändert"?
-- Open the window, change nothing: the save button must stay off. Change something and close without saving: nothing may change.
-- Tap the bin and read the question: it must name the drink. Cancel once, then delete once.
-- Log a normal drink with the plus afterwards. It must work as before, with photo.
+## New in this version (package 62): test this most
+Messages are now correct and clearer.
+- Before your real sign-up is done, note the address you use. After step 4, log out, go to
+  Registrieren and try to sign up again with the SAME address. The message that the address is
+  already registered must appear, with a visible mark on the field. Then change one letter of the
+  address: message and mark must disappear, and name and password must stay. Do not submit again.
+  Then log in with your account.
+- Log in once with a wrong password: clear message, password field marked. Then log in correctly.
+- Singular and plural: with exactly 1 the word must be "Punkt", "Getränk", "Abend", else "Punkte",
+  "Getränke", "Abende". Look in the message after saving, Rangliste, Statistik, Verlauf and the map.
+  Small beer or a low alcohol value with your own amount helps to get exactly 1 point.
+- Use the refresh button in Rangliste several times. No message about "Kein Netz" or
+  "Server gerade nicht erreichbar" may stay while the app works normally.
 
 ## Not a bug here
 - No live camera, the sample picture, no push messages, no installation to the home screen.
