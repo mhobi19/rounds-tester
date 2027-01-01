@@ -34,15 +34,14 @@ Write the whole report in simple German.
    Tap through all pages. With one member, 0 shared evenings is correct.
 6. Then follow your persona's goal.
 
-## New in this version (package 59): test this most
-The code was cleaned up. Nothing should look or behave differently, so look for anything broken:
-- Missing styles: text without spacing, unstyled buttons, overlapping or cut-off parts on any page.
-- Log a drink with the sample picture, also with a selfie, and check it in Rangliste and Verlauf.
-- Group: members, avatars with initials, wheel, settings, and saving a group picture (both crop steps).
-- Chat: send a message, check the avatars and the drink entries.
-- "Mein Abend" card and the monthly review preview in the group settings: tap right and left to
-  change the page, hold to pause, and check that the share card at the end appears.
-- The news window once says "Aufgeräumt". That is intended.
+## New in this version (package 60): test this most
+Only the look changed: glass cards, depth and shadows. Functions, order and texts are the same as before.
+- On every page: can you read all text, also on the group picture? Is anything cut off, overlapping or unstyled?
+- Is it clear at first glance what to tap? Say where your eye goes first on Rangliste, Verlauf, Karte and Gruppe.
+- Open and close every window: log a drink, counter, person, shop, chat, wheel. Does the content behind it disturb?
+- Selected and pressed buttons: can you tell them apart from the others?
+- Scroll Rangliste and Verlauf up and down and say if it stutters.
+- The news window once says "Neues Aussehen". That is intended.
 
 ## Not a bug here
 - No live camera, the sample picture, no push messages, no installation to the home screen.
