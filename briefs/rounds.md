@@ -35,17 +35,17 @@ Write the whole report in simple German.
    it, tap through all pages and write down which month it shows.
 6. Then follow your persona's goal.
 
-## New in this version (package 63): test this most
-The app now reports its own errors in the background. Users must not notice anything.
-- No new message, delay or flicker while you register, log in, save a drink, chat or switch tabs.
-  No "Kein Netz", "Server gerade nicht erreichbar" or "Die Datenbank ist noch nicht aktualisiert"
-  while the app works normally.
-- Log in once with a wrong password, then correctly: clear message, then everything works.
-- You are a normal user: there must be NO tab "Admin" and no list of errors anywhere.
-- Open Datenschutz and read the section "Fehlermeldungen": clear, nothing cut off. Go back: the app
-  still works.
-- Use every tab and the refresh button several times, close and reopen the page once. You stay
-  logged in and your drinks are still there.
+## New in this version (package 64): test this most
+Drinks and counters now wait on the phone while the server is down and are sent later. You cannot
+switch the server off, so check that normal saving still works exactly as before.
+- Save at least three drinks. Each appears exactly once in "Verlauf", with its points, and no entry
+  stays marked "wartet" while the app works normally.
+- Open the counters ("Zähler"). Count one Zigarette and one Snus, then count Zigarette twice more and
+  take one back with minus. The numbers must match what you did, also after closing and reopening.
+- No message "Server gerade nicht erreichbar" or "Kein Netz" while the app works normally.
+- Close and reopen the page, then switch tabs and refresh several times. You stay logged in, and no
+  drink or counter is missing or doubled.
+- Log out and log in again: your drinks and counters are still there.
 
 ## Not a bug here
 - No live camera, the sample picture, no push messages, no installation to the home screen.
